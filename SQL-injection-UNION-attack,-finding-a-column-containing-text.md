@@ -126,4 +126,4 @@ error happened this mean the column is not string. and will try second NULL valu
 
 
 
- 
+ an error disappear, this mean 
