@@ -78,7 +78,8 @@ now we need to use SQL query to to detect number of columns
 
 
 
-- NULL is used to detect numbers of columns in database and it differ from database to another 
+- NULL is used to detect numbers of columns in database and it differ from database to another.
+we can use another thing replace NULL (' ORDER BY 1--) dont forget to change number before -- until error disapear 
 
 
 
