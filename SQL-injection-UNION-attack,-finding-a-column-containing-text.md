@@ -71,3 +71,5 @@ we get Internal Server Error . this indicate that maybe vulenrable to SQL inject
 try add this query ( '+UNION+SELECT+NULL,NULL,NULL-- )
 
 
+EXPLAIN :- we are brek the query with single coute and union to retrive data from other tables and display resault in single 
+
