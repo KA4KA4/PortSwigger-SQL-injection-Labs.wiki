@@ -4,9 +4,14 @@ hello
 
 first we need to prepare our lab 
 
+
 access the lab
 
+
 turn on burpsuite intercept on 
+
+
+
 
 
 
@@ -21,4 +26,9 @@ turn on burpsuite intercept on
 
 
 choose gift module and send it to repeater 
+
+
+
+
+
 
