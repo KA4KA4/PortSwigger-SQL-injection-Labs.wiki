@@ -97,9 +97,9 @@ now we need to know data type of NULL values which mean value maybe string such 
 note that there are a lot of data type, but we need to know ich string value. 
 
 
+in real world we need to know datatype because we can replace the value with data version or name of tables 
 
 
-
-
+now replace 
 
  
