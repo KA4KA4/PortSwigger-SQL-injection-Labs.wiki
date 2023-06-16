@@ -58,6 +58,39 @@ so now add single
 
 
 
+![8](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/ed67bef6-2e02-449d-9def-b01f364e79e3)
+
+
+
+
+
+Observe that an error occurs. 
+
+
+
+
+
+
+now we need to use SQL query to to detect number of columns 
+
+- unuin is query that use to gather information from another tables from database , it using to combine the results of multiple SELECT statements into a single result set , This can be useful when you need to retrieve and aggregate data from multiple tables or databases. 
+
+
+
+
+- NULL 
+
+
+this lab we just need to know number of columns we don't need to get data from dtabase 
+
+
+if we need to get number of columns we will use 'union+select+NULL  
+
+
+
+
+
+
 
 
 
