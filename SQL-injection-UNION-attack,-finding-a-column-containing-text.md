@@ -74,7 +74,18 @@ try add this query ( '+UNION+SELECT+NULL,NULL,NULL-- )
 - EXPLAIN :- we are brek the query with single coute and union query to retrive data from other tables and display resault in single value and select query for fetch data from database and null for detect how many columns in tables in database, every NULL value expression of column and we end query with dash dash to tell database is that ending of query 
 
 
-- note:- every time i added NULL value it an error occurs this mean 
+- note:- every time i added NULL value it an error occurs untill add three NULL value error disapear this mean the number of colimns that inside tables is three. this mean error will still apear untill i add right columns 
+
+
+
+
+
+
+
+
+
+
+
 
 
 
