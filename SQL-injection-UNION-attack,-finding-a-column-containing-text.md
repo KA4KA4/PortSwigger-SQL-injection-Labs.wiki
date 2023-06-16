@@ -86,6 +86,7 @@ try add this query ( '+UNION+SELECT+NULL,NULL,NULL-- )
 
 
 
+![7](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/162ce408-6709-45f6-8f1e-d5d81681c841)
 
 
 
