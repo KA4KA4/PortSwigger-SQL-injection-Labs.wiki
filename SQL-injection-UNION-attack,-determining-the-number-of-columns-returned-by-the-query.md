@@ -91,6 +91,41 @@ this lab we just need to know number of columns we don't need to get data from d
 if we need to get number of columns we will use 
 
 
+'union+select+NULL--  
+
+
+
+
+![9](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/d902dd7a-7bf2-4ee9-bab1-27aec33088a0)
+
+
+
+
+
+
+we get error, this mean number of columns is not one,try add null value untill error disapear
+
+
+
+
+
+
+![10](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/b430792d-a3c6-4acf-ad0c-b1ce7c9fe97c)
+
+
+
+
+
+now we solve the lab, thankyou 💯 
+
+
+
+this lab we just need to know number of columns we don't need to get data from dtabase 
+
+
+if we need to get number of columns we will use 
+
+
 'union+select+NULL  
 
 
