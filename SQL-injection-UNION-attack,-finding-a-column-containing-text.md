@@ -60,8 +60,14 @@ the  first thing is that we need to break syntax and make error, we can use ' or
 
 
 
-now we get internel server error 
 
 
+
+
+
+we get Internal Server Error . this indicate that maybe vulenrable to SQL injection 
+
+
+try add this query ( '+UNION+SELECT+NULL,NULL,NULL-- )
 
 
