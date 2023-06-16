@@ -93,5 +93,13 @@ try add this query ( '+UNION+SELECT+NULL, NULL,NULL-- )
 
 
 
+now we need to know data type of NULL values which mean value maybe string such as (word) or numbers such as 12345. 
+note that there are a lot of data type, but we need to know ich string value. 
 
 
+
+
+
+
+
+ 
