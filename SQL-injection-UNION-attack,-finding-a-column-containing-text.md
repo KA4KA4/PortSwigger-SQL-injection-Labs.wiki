@@ -60,4 +60,8 @@ the  first thing is that we need to break syntax and make error, we can use ' or
 
 
 
+now we get internel server error 
+
+
+
 
