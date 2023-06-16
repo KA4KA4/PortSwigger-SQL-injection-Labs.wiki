@@ -97,9 +97,33 @@ now we need to know data type of NULL values which mean value maybe string such 
 note that there are a lot of data type, but we need to know ich string value. 
 
 
-in real world we need to know datatype because we can replace the value with data version or name of tables 
+in real world we need to know datatype because we can replace the value with data version or tables names or columns
+ 
 
 
-now replace 
+now replace NULL value with any word
+
+
+
+
+![error](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/8b372040-2f52-4643-b3d6-78decb6e2229)
+
+
+
+
+
+
+
+error happened this mean the column is not string. and will try second NULL value. 
+
+
+
+
+
+![8](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/da74b675-ebc6-4073-a59e-8ff87a3abc95)
+
+
+
+
 
  
