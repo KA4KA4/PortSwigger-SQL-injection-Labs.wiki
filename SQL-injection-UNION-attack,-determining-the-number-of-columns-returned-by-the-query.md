@@ -78,13 +78,27 @@ now we need to use SQL query to to detect number of columns
 
 
 
-- NULL 
+- NULL is used to detect numbers of columns in database and it differ from database to another 
+
+
+
 
 
 this lab we just need to know number of columns we don't need to get data from dtabase 
 
 
-if we need to get number of columns we will use 'union+select+NULL  
+if we need to get number of columns we will use 
+
+
+'union+select+NULL  
+
+
+
+
+
+
+
+
 
 
 
