@@ -33,3 +33,31 @@ choose gift module and send it to repeater
 
 ![1](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/c79009eb-e9c7-41b7-b88f-f1f5987cc18c)
 
+
+
+
+
+
+
+now we are prepare for testing , lets start 
+
+
+
+
+
+
+the  first thing is that we need to break syntax and make error, we can use ' or " or / or endoding  
+
+
+
+
+
+![2](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/2d2c9a54-7776-4b78-896b-2e6aa05122c5)
+
+
+
+
+
+
+
+
