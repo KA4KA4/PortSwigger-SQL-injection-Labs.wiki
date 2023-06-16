@@ -126,4 +126,42 @@ error happened this mean the column is not string. and will try second NULL valu
 
 
 
- an error disappear, this mean 
+ an error disappears, this mean the second column in tables is contain string.
+
+
+to solve the lab we need to add value that portswigger give us 
+
+
+
+![9](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/3313e954-68be-4fe5-afdc-b2df84494428)
+
+
+
+
+
+
+
+add this value in second colum 
+
+
+![error](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/96949bcf-bde3-4da3-83af-bab88893f2a3)
+
+
+
+
+
+
+now we solve the lab 
+
+
+
+
+![11](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/c288394d-41f0-40f2-8d2a-00c5e5549f2d)
+
+
+
+thank you 🥇 
+
+
+
+
