@@ -10,3 +10,20 @@ add ' in parameter
 
 
 ![2](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/b6f7e290-7b94-4c02-96a2-04bff0e8f290)
+
+
+
+now we get (internal server error)
+
+
+
+
+
+now we need to detect number of columns that inside tables to extract usernames and passwords, we will add this query below
+
+ 'UNION+SELECET+NULL,NULL--
+
+
+  
+EXPLAIN: - first query we break syntax with (') to ensure there is SQL injection and database handling our requests  
+
