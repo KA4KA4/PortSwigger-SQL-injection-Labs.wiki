@@ -56,9 +56,44 @@ good now we know number of columns. the next step is know names of table and col
 
 - note:- in real life bug hunting you didnt know anything of database but you can get it via knowing version of database then know get that from information scheme 
 
+
+
+
+
 -information scheme is default tables and columns and relationships and structure of data that created into database while creating. this static and differs from database to another 
 
 
+
+
+
+portswigger help us and give name of columns and name of table. 
+
+
+
+
+
+
+
+now we need to get usernames and password of users 
+add the query :-
+
+'UNION+SELECT+username,password+FROM+USERS--
+
+
+-EXPLAIN :- the query is refer to make union two columns into table called username and password get that from table ncalled users and retrieve them together 
+
+
+
+![5](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/a8e1806e-ef76-4e70-b7d6-bcbdf3a13d78)
+
+
+
+
+after add qwery refresh page and we will see usernames and passwords 
+
+
+
+to solve the lab just need password of admin username 
 
 
 
