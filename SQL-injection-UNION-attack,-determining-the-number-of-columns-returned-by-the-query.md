@@ -120,13 +120,6 @@ now we solve the lab, thankyou 💯
 
 
 
-this lab we just need to know number of columns we don't need to get data from dtabase 
-
-
-if we need to get number of columns we will use 
-
-
-'union+select+NULL  
 
 
 
