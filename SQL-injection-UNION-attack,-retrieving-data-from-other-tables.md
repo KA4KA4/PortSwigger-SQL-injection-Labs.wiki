@@ -56,4 +56,10 @@ good now we know number of columns. the next step is know names of table and col
 
 - note:- in real life bug hunting you didnt know anything of database but you can get it via knowing version of database then know get that from information scheme 
 
-information scheme is default tables and columns and relationships that created into database while creating. this static and 
+-information scheme is default tables and columns and relationships and structure of data that created into database while creating. this static and differs from database to another 
+
+
+
+
+
+
