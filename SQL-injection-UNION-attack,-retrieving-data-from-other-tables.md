@@ -52,4 +52,8 @@ write  'UNION+SELECT+NULL,NULL--
 
 
 
-good now we know number of columns. the next step is 
+good now we know number of columns. the next step is know names of table and columns.
+
+- note:- in real life bug hunting you didnt know anything of database but you can get it via knowing version of database then know get that from information scheme 
+
+information scheme is default tables and columns and relationships that created into database while creating. this static and 
