@@ -25,5 +25,4 @@ now we need to detect number of columns that inside tables to extract usernames 
 
 
   
-EXPLAIN: - first query we break syntax with (') to ensure there is SQL injection and database handling our requests  
-
+- EXPLAIN: - first query we break syntax with (') to ensure there is SQL injection and database handling our requests, then use UNION+SELECT 
