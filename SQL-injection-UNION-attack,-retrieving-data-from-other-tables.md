@@ -25,4 +25,13 @@ now we need to detect number of columns that inside tables to extract usernames 
 
 
   
-- EXPLAIN: - first query we break syntax with (') to ensure there is SQL injection and database handling our requests, then use UNION+SELECT whereas union select is query using for retrieve data from other columns in single value, then use NULL this value 
+- EXPLAIN: - first query we break syntax with (') to ensure there is SQL injection and database handling our requests, then use UNION+SELECT whereas union select is query using for retrieve data from other columns in single value, then use NULL this value is used to detect numbers of columns in database. it differs from database to another. we can use another thing replace NULL (' ORDER BY 1--) don't forget to change number before -- until error disappear. and end our query with -- to know the database ending of query.
+
+
+
+
+
+
+
+after add 
+
