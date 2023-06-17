@@ -33,5 +33,23 @@ now we need to detect number of columns that inside tables to extract usernames 
 
 
 
-after add 
+now we still add NULL Value untill error disappear and this indicate number of columns 
 
+
+
+
+
+write  'UNION+SELECT+NULL,NULL--
+
+
+
+
+
+
+![3](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/9a3662c4-03cc-4fe1-b04d-1c53096dd854)
+
+
+
+
+
+good now we know number of columns. the next step is 
