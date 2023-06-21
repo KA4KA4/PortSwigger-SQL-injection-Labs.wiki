@@ -150,14 +150,17 @@ note we cant use the first becouse this is not string.
 now add then query 
 
 
+
+
+
 '+UNION+SELECT+NULL,username||'='||password+FROM+users--
 
 
+-aggregate explain: we use union select to retrieve data from other tables. then detect number of columns that in tables. then knoing datatype of each column to add strings and know the second column is string. then use concatenation operator to merge two columns (username & password) in the value from users table. and end query with -- to a comment indicator in SQL, which will cause the rest of the query to be ignored.
 
 
 
-
-![4](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/ebd65224-518a-42d3-90e6-ed68033efce5)
+![5](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/5b82dcd6-ee8c-4687-aabc-b4f44b37a0c8)
 
 
 
