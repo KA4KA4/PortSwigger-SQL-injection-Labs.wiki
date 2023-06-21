@@ -140,9 +140,11 @@ now add query in burp suite
 
 
 
+'UNION+SELECT+banner,NULL+FROM+v$version--
 
 
-- Explain:  
+- Explain: first query we break syntax with (') to ensure there is SQL injection and database handling our requests, then use UNION+SELECT whereas union select is query using for retrieve data from other columns in single value, then use NULL this value is used to detect numbers of columns in database. still add NULL value until database response error this mean number of columns is not existing. Then add banner this column in default table in database. banner column display name and version number of database. Then use v$version this replacement of DUAL. DUAL  table is typically used in SQL statements that require a table reference, but where no real table is needed. In this case, it is being used to provide a simple way to select the constant string values 'abc' and 'def'.  
+
 
 
 
@@ -162,3 +164,9 @@ to make sure your query is correct search in response about version and you will
 
 
 
+
+
+
+
+
+now we solve the lab  thank you 🥇 
