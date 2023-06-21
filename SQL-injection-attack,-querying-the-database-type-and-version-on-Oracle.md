@@ -80,6 +80,11 @@ now replace NULL value to text
 
 
 
+coool the two columns are string values. 
+
+
+
+
 to make sure our query handling in database we can see this the word (asd) in response 
 
 
@@ -89,7 +94,6 @@ to make sure our query handling in database we can see this the word (asd) in re
 
 
 
-coool the two columns are string values. 
 
 
 
