@@ -80,7 +80,7 @@ add the query :-
 'UNION+SELECT+username,password+FROM+USERS--
 
 
--EXPLAIN :- the query is refer to make union two columns into table called username and password get that from table ncalled users and retrieve them together 
+- EXPLAIN :- the query is refer to make union two columns into table called username and password get that from table ncalled users and retrieve them together 
 
 
 
@@ -93,7 +93,12 @@ after add qwery refresh page and we will see usernames and passwords
 
 
 
-to solve the lab just need password of admin username 
+to solve the lab just need password of admin username ,find it 
+
+
+
+
+
 
 
 
