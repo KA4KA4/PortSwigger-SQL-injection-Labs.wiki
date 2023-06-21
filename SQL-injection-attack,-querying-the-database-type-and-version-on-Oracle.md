@@ -29,7 +29,11 @@ now we get error on database means this may be vulnerable to SQL injection.
 
 
 
-in real world bug bounty, there are types of databases and every database has different syntax about handling requests. if you still have error while testing you can use another syntax of database. this lab 
+in real world bug bounty, there are types of databases such as (Oracle-Microsoft-PostgreSQL-MySQL) and each database has different syntax about handling requests. if you still have error while testing you can use another syntax of database. 
+this lab target Oracle database and as i say before it has differ syntex 
+
+
+
 
 
 
