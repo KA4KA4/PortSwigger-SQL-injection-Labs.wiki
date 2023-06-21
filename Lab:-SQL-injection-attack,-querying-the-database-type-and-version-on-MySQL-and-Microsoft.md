@@ -69,4 +69,31 @@ after know structure query of database we need to know number of columns
 
 
 
+add qury in bursuite 
 
+
+
+![3](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/69835436-aa68-4e8b-831d-72506bc675a4)
+
+
+
+
+****
+
+
+
+
+
+now open cheat of portswigger and goto database version 
+
+
+
+
+![4](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/b6f36582-4e05-4795-9ce9-1378dbbe4559)
+
+
+
+
+
+
+note that MySQL and Microsoft
