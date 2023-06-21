@@ -70,6 +70,39 @@ note that there are a lot of datatypes, but we need detect string value.
 
 
 
+now replace NULL value to text 
+
+
+
+
+![3](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/05b234a9-ff3b-448d-8b52-d7fc9097fba1)
+
+
+
+
+to make sure our query handling in database we can see this the word (asd) in response 
+
+
+
+![4](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/e2379b63-f887-4735-a836-bb08eab18a17)
+
+
+
+
+coool the two columns are string values. 
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
