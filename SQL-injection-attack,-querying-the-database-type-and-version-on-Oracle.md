@@ -35,7 +35,7 @@ this lab target Oracle database and as i say before it has differed syntax.
 
 
 
--UNION SELECT is query that use to gather information from another tables from database, it using to combine the results of multiple SELECT statements into a single result set, this can be useful when you need to retrieve and aggregate data from multiple tables or databases.
+- UNION SELECT is query that use to gather information from another tables from database, it using to combine the results of multiple SELECT statements into a single result set, this can be useful when you need to retrieve and aggregate data from multiple tables or databases.
 
 
 
@@ -56,7 +56,7 @@ UNION+SELECT+'NULL','NULL'+FROM+DUAL--
 
 
 
--EXPLAIN: - first query we break syntax with (') to ensure there is SQL injection and database handling our requests, then use UNION+SELECT whereas union select is query using for retrieve data from other columns in single value, then use NULL this value is used to detect numbers of columns in database. still add NULL value until database response error this mean number of column is not exist.then use DUAL  The DUAL table is typically used in SQL statements that require a table reference, but where no real table is needed. In this case, it is being used to provide a simple way to select the constant string values 'abc' and 'def'.
+- EXPLAIN: - first query we break syntax with (') to ensure there is SQL injection and database handling our requests, then use UNION+SELECT whereas union select is query using for retrieve data from other columns in single value, then use NULL this value is used to detect numbers of columns in database. still add NULL value until database response error this mean number of column is not exist.then use DUAL  The DUAL table is typically used in SQL statements that require a table reference, but where no real table is needed. In this case, it is being used to provide a simple way to select the constant string values 'abc' and 'def'.
 
 
 
@@ -142,7 +142,7 @@ now add query in burp suite
 
 
 
--Explain:  
+- Explain:  
 
 
 
