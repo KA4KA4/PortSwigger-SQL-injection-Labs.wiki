@@ -96,4 +96,47 @@ now open cheat of portswigger and goto database version
 
 
 
-note that MySQL and Microsoft
+note that MySQL and Microsoft has the same query when write version (@@version)
+
+
+
+
+
+now add query with version of database
+ 'UNION+SELECT+@@version,NULL#
+
+
+
+
+
+
+
+![7](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/0e0c2368-436b-4618-be2e-0c92a8c08ea8)
+
+
+
+
+
+ok response , to make sure that our query is done successfully looking for in response of database version 
+
+
+
+
+![8](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/4eb87f3e-1a93-4eb6-8326-825f41e618ef)
+
+
+
+
+
+
+this is in the last of the page 
+
+
+
+
+now we solve the lab . thank you 🥇 
+
+
+
+
+
