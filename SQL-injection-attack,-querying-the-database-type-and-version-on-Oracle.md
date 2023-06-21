@@ -99,6 +99,39 @@ to make sure our query handling in database we can see this the word (asd) in re
 
 
 
+now we need to to get version database to solve the lab. 
+
+
+
+portswigger facilitate and make cheat cheat queries for databases check this link https://portswigger.net/web-security/sql-injection/cheat-sheet
+
+
+
+
+
+i chose versoin  oracle 
+
+
+
+
+![5](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/e27d5daa-e2f7-418a-8226-211889a031ac)
+
+
+
+
+
+
+
+now add query in burp suite 
+
+'UNION+SELECT+banner,NULL+FROM+v$version--
+
+
+
+
+
+
+![6](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/4d57a908-e9c1-4e77-9e87-71d47739f04e)
 
 
 
@@ -109,7 +142,23 @@ to make sure our query handling in database we can see this the word (asd) in re
 
 
 
+-Explain:  
 
+
+
+
+
+
+
+
+to make sure your query is correct search in response about version and you will see version number 
+
+
+
+
+
+
+![7](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/65c699d9-b9ac-43d3-be5f-bcfa74f1a7b6)
 
 
 
