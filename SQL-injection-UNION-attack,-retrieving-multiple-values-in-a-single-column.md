@@ -51,8 +51,60 @@ now we can use query of SQL injection to know number of columns.
 
 '+UNION+SELECT+NULL,NULL--
 
--EXPAIN : the query use union select. this is query used to retrieve data from other columns and get it in single row. then the second method, 
+-EXPAIN: the query use union select. this is query used to retrieve data from other columns and get it in single row. then the second method (NULL) is value and used to detect number of columns and to detect data type of columns . then end the query with -- is a comment indicator in SQL, which will cause the rest of the query to be ignored.
 
+
+
+
+
+
+after knowing the query first this we need to know number of columns. we know that via add null value until get error , when we get error this mean that this column is not exist. 
+
+
+after add null into query we know number of columns are two
+
+
+
+
+
+![2](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/fa3cac25-4edb-4a7f-9349-27fc57287004)
+
+
+
+
+
+
+
+
+
+now we need to know data type of columns. meaning that e need to know which column string and which column is integer.  
+
+
+try add string value in first colum 
+
+
+
+
+![3](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/850b8941-818b-40cc-ae6c-970c303cfe84)
+
+
+
+
+
+the error indicate that the first column is not string 
+
+
+
+
+
+
+try add string value in second column 
+
+
+
+
+
+![4](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/3f9d8983-798b-49d3-a763-086f84a30f4d)
 
 
 
