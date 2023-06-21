@@ -93,7 +93,33 @@ after add qwery refresh page and we will see usernames and passwords
 
 
 
-to solve the lab just need password of admin username ,find it 
+to solve the lab just need password of admin username, we can find it in previous page 
+
+
+![8](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/4e2aae22-d795-4338-a772-1dd7cd0d2d6a)
+
+
+
+
+
+open login page and login with admin user and add password 
+
+
+
+
+
+
+
+![9](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/3afbf840-e55f-4b77-b4cd-464ef6c6daae)
+
+
+
+and now we solve the lab 🥇 
+
+
+thank you ....
+
+ 
 
 
 
