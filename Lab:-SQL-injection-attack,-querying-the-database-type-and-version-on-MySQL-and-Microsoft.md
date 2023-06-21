@@ -10,4 +10,5 @@ add single quote
 
 
 
+![1](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/b810e0ab-caa3-456e-83ad-e459f5e9bbd3)
 
