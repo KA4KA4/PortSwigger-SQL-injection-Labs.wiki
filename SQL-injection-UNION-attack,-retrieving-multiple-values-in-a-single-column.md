@@ -167,6 +167,12 @@ now add then query
 
 
 
+copy url of response and paste it in brawser 
+
+
+
+
+![6](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/a4852c7f-d298-4d8c-aa48-d59c9ffda294)
 
 
 
@@ -177,11 +183,26 @@ now add then query
 
 
 
+no we have sername and password 
+
+
+
+
+
+to solve the lab ligin with admin user 
+
+
+![7](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/61a8e878-5f96-41c2-98ee-962824e86329)
 
 
 
 
 
 
+
+
+
+
+now we solve the lab. thank you! 🥇 
 
 
