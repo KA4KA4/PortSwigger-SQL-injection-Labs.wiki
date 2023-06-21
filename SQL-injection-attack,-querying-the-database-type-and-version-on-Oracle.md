@@ -30,7 +30,33 @@ now we get error on database means this may be vulnerable to SQL injection.
 
 
 in real world bug bounty, there are types of databases such as (Oracle-Microsoft-PostgreSQL-MySQL) and each database has different syntax about handling requests. if you still have error while testing you can use another syntax of database. 
-this lab target Oracle database and as i say before it has differ syntex 
+this lab target Oracle database and as i say before it has differed syntax. 
+
+
+
+
+-UNION SELECT is query that use to gather information from another tables from database, it using to combine the results of multiple SELECT statements into a single result set, this can be useful when you need to retrieve and aggregate data from multiple tables or databases.
+
+
+
+
+in Oracle database when use union select should refer to column called DUAL. DUAL is built in table. DUAL table is default in information scheme of ORACLE database. The DUAL table is a special one-row, one-column table present by default in all Oracle databases.
+
+
+
+
+now add Query 
+
+UNION+SELECT+'NULL','NULL'+FROM+DUAL--  
+
+
+
+
+![2](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/343f998c-f876-4251-b726-e5990d1e1b46)
+
+
+
+EXPLAIN: - first query we break syntax with (') to ensure there is SQL injection and database handling our requests, then use UNION+SELECT whereas union select is query using for retrieve data from other columns in single value, then use NULL this value is used to detect numbers of columns in database. still add NULL value until database response error this mean number of column is not exist.then use DUAL  The DUAL table is typically used in SQL statements that require a table reference, but where no real table is needed. In this case, it is being used to provide a simple way to select the constant string values 'abc' and 'def'.
 
 
 
@@ -39,17 +65,13 @@ this lab target Oracle database and as i say before it has differ syntex
 
 
 
+after knowing database and number of columns we need to detect datatype of columns, which mean knowing which column is string
+note that there are a lot of datatypes, but we need detect string value. 
 
 
 
 
-we need to know number of columns existing tables.
 
-
- 
-use query added to database to know what will happen in backend 
-
-'UNION+SELECT
 
 
 
