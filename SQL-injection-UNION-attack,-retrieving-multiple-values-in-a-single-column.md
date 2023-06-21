@@ -122,4 +122,63 @@ now we not get error, this means the second column is string, and that what we w
 
 
 
+portswigger gave us names of column names and table names, we need to gat username and password from table, we will use CONCATINATION.
+
+
+
+
+
+-CONCATINATION: this operation in programming language indicate to merge two or more values in one column and use operator such as || this is operator and used to concatenate the username and password fields together
+
+this means we can get the username and password fields together in second column. 
+
+
+
+
+
+
+
+
+note we cant use the first becouse this is not string.
+
+
+
+
+
+
+
+now add then query 
+
+
+'+UNION+SELECT+NULL,username||'='||password+FROM+users--
+
+
+
+
+
+
+![4](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/ebd65224-518a-42d3-90e6-ed68033efce5)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
