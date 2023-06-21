@@ -110,3 +110,16 @@ try add string value in second column
 
 
 
+
+now we not get error, this means the second column is string, and that what we will working on it 
+
+
+
+
+
+
+
+
+
+
+
