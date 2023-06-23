@@ -148,7 +148,7 @@ each database has information scheme and it differ other database. type of datab
 
 and when search on tables table name in information scheme called (table name)
 
-
+The view tables contains all tables and views defined in the current database.
 
 
 ![5](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/758e2f28-4c08-4635-a748-5f83d84c18e5)
@@ -183,13 +183,27 @@ the query will add as a follwing:
 'UNION+SELECT+NULL,table_name+FROM+information_schema.tables--
 
 
+
+
+
+![7](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/e346be1f-bcd5-4738-b411-7eda4106c665)
+
+
+
+
+
+
 this is a syntax of query that handling with PostgreSQL database to retrieve table name in database 
 
 
+copy URL and open link in brawser uou will all of tables that inside database 
 
 
 
 
+
+
+****
 
 
 
