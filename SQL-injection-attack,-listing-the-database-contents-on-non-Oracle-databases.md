@@ -80,6 +80,42 @@ now we need to know number of columns. use this query.
 
 
 
-after knowing number of columns, we need to know datatypes of these columns. there are a lot of datatypes in programming language, but we want string because that we To make up for his place. 
+after knowing number of columns, we need to know datatypes of these columns. there are a lot of datatypes in programming language, but we want string because that we To make up for his place with usernames and password column. 
+
+
+
+
+
+
+now change NULL Value with string 
+
+
+
+
+![3](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/7458f7b6-301e-4ccf-9133-256fb018e254)
+
+
+
+
+
+
+
+Cool the 2 columns are string. 
+
+
+
+
+
+
+****
+
+
+
+
+
+
+
+
+
 
 
