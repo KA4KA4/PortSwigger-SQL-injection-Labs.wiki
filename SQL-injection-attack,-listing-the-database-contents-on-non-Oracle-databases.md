@@ -120,7 +120,7 @@ now we need to determine the name of this table and the columns it contains, the
 
 
 
-the address of lab indicates that lab does not intend non-Oracle databases  this mean database maybe on of the following (Microsoft - PostgreSQL - MySQL)
+the address of lab indicates that lab does not intend non-Oracle databases this mean database maybe on of the following (Microsoft - PostgreSQL - MySQL)
 
 
 
@@ -128,5 +128,9 @@ the address of lab indicates that lab does not intend non-Oracle databases  this
 
 by default when create database to the first time this something called information scheme 
 
--  information scheme is default database that created when create database for the first time. this define the structure and scheme of own database. 
+-  information scheme is default database is that created when create database for the first time. this defines the structure and scheme of own database.
+each table and column that developer create it added into information scheme.
+basically information scheme views are read-only, system-defined views that provide metadata information. 
+
+
 
