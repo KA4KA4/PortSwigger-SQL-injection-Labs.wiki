@@ -72,3 +72,14 @@ now we need to know number of columns. use this query.
 
 
 
+
+
+****
+
+
+
+
+
+after knowing number of columns, we need to know datatypes of these columns. there are a lot of datatypes in programming language, but we want string because that we To make up for his place. 
+
+
