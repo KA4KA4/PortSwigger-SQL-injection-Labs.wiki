@@ -236,6 +236,45 @@ now we have name pf table but dont have name of columns . till problem . open ch
 
 
 
+query will be as follwing 
+
+
+
+'UNION+SELECT+NULL,column_name+FROM+information_schema.columns+WHERE+table_name='users_pviogr'--
+
+
+
+
+![12](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/f03fe58a-6abb-4f52-80e7-0edf9f7b70c9)
+
+
+
+
+- Explain: UNION: The UNION keyword combines the results of two SELECT statements into a single result set.
+SELECT NULL: This statement selects NULL as the only column value in the first result set. This is done
+column_name FROM information_schema.columns WHERE table_name='users_pviogr': This returns the list of column names in the "users_pviogr" table, which are stored in the "information_schema.columns" view. The view provides metadata about the tables and columns in a database.
+
+
+
+cope URL and paste in brawser 
+
+
+
+![13](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/24cb9db5-47f4-4599-b927-2c59f352adc1)
+
+
+
+
+
+
+this is the list of column names in the users_pviogr table. important for us is usernames and passwords as following 
+
+
+
+username_izjqrz
+
+
+password_wnbcxg
 
 
 
@@ -243,16 +282,45 @@ now we have name pf table but dont have name of columns . till problem . open ch
 
 
 
+we will create new query to get all of username and password . as following 
+
+
+
+
+'UNION+SELECT+username_izjqrz,password_wnbcxg+FROM+users_pviogr--
+
+
+
+![16](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/c8898b1b-f278-4ab0-9e25-f1b7692f3696)
+
+
+
+
+
+copy URL and paste you will see username and password . we just need administrator password
+
+
+
+
+![15](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/84a2daf4-4bc5-482d-904b-015c629fd33d)
 
 
 
 
 
 
+login as administrator user 
+
+
+
+![17](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/ae7bb748-51d8-4a37-a838-ce6d488a762a)
 
 
 
 
+
+
+we solve the lab . thank you 🥇 
 
 
 ****
