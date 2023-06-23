@@ -115,7 +115,18 @@ Cool the 2 columns are string.
 
 
 
+now we need to determine the name of this table and the columns it contains, then retrieve the contents of the table to obtain the username and password of all users. 
 
 
 
+
+the address of lab indicates that lab does not intend non-Oracle databases  this mean database maybe on of the following (Microsoft - PostgreSQL - MySQL)
+
+
+
+
+
+by default when create database to the first time this something called information scheme 
+
+-  information scheme 
 
