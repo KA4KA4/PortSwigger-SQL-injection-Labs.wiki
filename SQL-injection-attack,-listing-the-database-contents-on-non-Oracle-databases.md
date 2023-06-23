@@ -33,7 +33,7 @@ now i sent single quote ' to see what happen
 
 
 
-now we get error this indicate that may be vulenrable to SQL injection 
+now we get error this indicate that may be vulnerable to SQL injection. 
 
 
 
@@ -45,13 +45,26 @@ now we get error this indicate that may be vulenrable to SQL injection
 
 
 
-now we need to know number of culmens and datatype of these columns. 
+now we need to know number of columns. use this query. 
 
 
 
 
 
+'UNION+SELECT+NULL,NULL--
 
+
+
+
+![2](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/61e7a799-0ab0-46bd-8a4d-d4a0c3c9d565)
+
+
+
+
+
+'UNION+SELECT+NULL,NULL--
+
+- Explain: start break the query by add single code (') then use union select this is a query used to retrieve sensitive data from other columns and set result in single Rows. then use NULL value for knowing number of columns in tables. each Value Number represent of column number. we can select number of columns by using order by 1-- and ad after number 1 represent number of columns too. ending the query by add (--) is comment used to ending the query and any thing comes after comment will be ignored. and this way how database handling queries that comes from user.
 
 
 
