@@ -134,3 +134,68 @@ basically information scheme views are read-only, system-defined views that prov
 
 
 
+each database has information scheme and it differ other database. type of database is PostgreSQL and if you want to know information scheme of database google it (and the same word if database is differed)
+
+
+
+
+
+
+![4](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/7f3860ce-b62f-4988-8adf-5d68c992f218)
+
+
+
+
+and when search on tables table name in information scheme called (table name)
+
+
+
+
+![5](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/758e2f28-4c08-4635-a748-5f83d84c18e5)
+
+
+
+
+
+now we can add it in query 
+
+
+
+note portswigger has information about every database about comment and content and query form that. 
+check this link  https://portswigger.net/web-security/sql-injection/cheat-sheet
+
+
+
+
+
+
+now we can choose this form 
+
+
+![6](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/bc25272e-4f6d-4c0d-a83d-8e41e8cded4f)
+
+
+
+
+
+the query will add as a follwing:
+
+'UNION+SELECT+NULL,table_name+FROM+information_schema.tables--
+
+
+this is a syntax of query that handling with PostgreSQL database to retrieve table name in database 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
