@@ -128,5 +128,5 @@ the address of lab indicates that lab does not intend non-Oracle databases  this
 
 by default when create database to the first time this something called information scheme 
 
--  information scheme 
+-  information scheme is default database that created when create database for the first time. this define the structure and scheme of own database. 
 
