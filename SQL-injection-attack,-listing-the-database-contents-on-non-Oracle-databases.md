@@ -209,6 +209,30 @@ copy URL and open link in browser you will see all of tables that inside databas
 
 
 
+you will see all of tables that inside database.  note there are default tables this specifically this structure with database start with Pg   
+
+
+
+
+but the important for us is users table, we found the table 
+
+
+
+
+
+![9](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/df3227bb-a0b7-48ae-8d5b-4dd5a630db96)
+
+
+
+
+
+
+now we will add new query for database 
+
+
+
+
+
 
 
 
