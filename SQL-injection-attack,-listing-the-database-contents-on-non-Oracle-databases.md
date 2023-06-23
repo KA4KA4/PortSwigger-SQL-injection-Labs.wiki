@@ -227,7 +227,24 @@ but the important for us is users table, we found the table
 
 
 
-now we will add new query for database 
+now we have name pf table but dont have name of columns . till problem . open cheat of portswigger to get syntax 
+
+
+
+
+![10](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/80defc3d-9e03-4293-aecb-220073fd791e)
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
