@@ -157,7 +157,7 @@ The view tables contains all tables and views defined in the current database.
 
 
 
-now we can add it in query 
+now we can add it in query. 
 
 
 
@@ -193,10 +193,21 @@ the query will add as a follwing:
 
 
 
-this is a syntax of query that handling with PostgreSQL database to retrieve table name in database 
+this is a syntax of query that handling with PostgreSQL database to retrieve table name in database. 
 
 
-copy URL and open link in brawser uou will all of tables that inside database 
+copy URL and open link in browser you will see all of tables that inside database. 
+
+
+
+
+
+
+![8](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/739c37e6-b269-407c-a2f6-6c3ba5d977e4)
+
+
+
+
 
 
 
