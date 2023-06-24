@@ -141,6 +141,244 @@ every database while creating. it has static default tables, and every table has
 
 
 
+now this is syntax of oracle database when retrieve table name 
 
 
 
+![4](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/ba195293-5070-4993-9fe4-12da1d1d02e4)
+
+
+for more information about oracle information scheme check this link  (https://docs.oracle.com/cd/E19078-01/mysql/mysql-refman-5.0/information-schema.html
+)
+
+
+
+now choose The INFORMATION_SCHEMA TABLES Table
+
+
+
+
+![6](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/5fc39cda-481c-4ab7-b33d-8489f993ce5f)
+
+
+
+
+The [TABLES](https://docs.oracle.com/cd/E19078-01/mysql/mysql-refman-5.0/information-schema.html#tables-table) table provides information about tables in databases.
+
+
+
+
+after knowing name of tables and syntax. query will be as following.  
+
+
+'UNION+SELECT+NULL,table_name+FROM+all_tables--
+
+
+
+
+
+![7](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/31364e05-3767-448f-8524-709d081271d0)
+
+
+
+
+
+- Explain The query UNION SELECT NULL,table_name FROM all_tables-- is attempting to find the names of all the tables in the database, since all_tables is a special Oracle view that contains a list of all the tables accessible to the current user in the database. Note that this query only retrieves the table names, not the column names as mentioned in your Stackoverflow question.
+
+- UNION: The UNION keyword combines the results of two SELECT statements into a single result set.
+- SELECT NULL: This statement selects NULL as the only column value in the first result set. This is done to ensure that the first SELECT statement has the same number of columns as the second SELECT statement, which is necessary for the UNION operator to work correctly.
+
+- table_name FROM all_tables: This statement selects the names of all tables in the database, using the special Oracle view all_tables. The table_name column in all_tables stores the names of all tables in the database.
+
+
+- --: This is a comment in SQL syntax that terminates the query to prevent any additional data from executing. Anything that follows -- in the query is ignored.
+
+
+
+
+
+
+
+
+copy URL and browse link you will see all of tables that exit in oracle database. 
+
+
+
+
+
+result is too much but we just want users table 
+
+
+
+
+![8](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/f7b4a62c-33ab-4794-829d-a9ed74fb9f35)
+
+
+
+
+****
+
+
+
+
+
+after knowing name of table, we will create new query to know name of username and password of columns names. 
+
+
+
+
+
+
+
+go back to this link and search on column https://docs.oracle.com/cd/E19078-01/mysql/mysql-refman-5.0/information-schema.html#tables-table 
+
+
+now choose columns name 
+
+
+
+
+
+![9](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/69f68eb9-62aa-429d-83ba-e30cafe0490b)
+
+
+
+
+
+and will edit the syntax  in portswigger cheet https://portswigger.net/web-security/sql-injection/cheat-sheet
+
+
+
+![10](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/0d7d9d37-473b-4a56-a0c0-e81d4439a379)
+
+
+
+
+
+
+
+query will be as follwing 
+
+
+
+'UNION+SELECT+NULL,COLUMN_NAME+FROM+all_tab_columns+WHERE+table_name='USERS_VLUVKU'--
+
+
+
+
+
+![11](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/b22c8484-c763-4dec-88df-9f41d9aab9b3)
+
+
+
+
+- Explain:
+
+- UNION: The UNION keyword combines the results of two SELECT statements into a single result set.
+- SELECT NULL: This statement selects NULL as the only column value in the first result set. This is done to ensure that the first SELECT statement has the same number of columns as the second SELECT statement, which is necessary for the UNION operator to work correctly.
+
+- COLUMN_NAME FROM all_tab_columns: This statement selects the names of all columns in the database, using the special Oracle view all_tab_columns. The COLUMN_NAME column in all_tab_columns stores the names of all columns in the database.
+
+
+- WHERE table_name='USERS_VLUVKU': This statement filters the results to only include columns from the table USERS_VLUVKU. The WHERE clause is used to limit the results to only those that meet a specific condition, in this case, filtering the results to only include columns from the table USERS_VLUVKU.
+
+
+- --: This is a comment in SQL syntax that terminates the query to prevent any additional data from executing. Anything that follows -- in the query is ignored.
+
+
+
+
+
+
+
+
+
+
+copy url and brawse link you will see name of columns 
+
+
+
+
+PASSWORD_HPWZVP
+USERNAME_ABETVA
+
+
+
+
+![12](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/fb95a748-350e-4b6f-a480-0fe709f45b96)
+
+
+
+
+
+now we have table name (USERS_VLUVKU) and username column (USERNAME_ABETVA) and password column (PASSWORD_HPWZVP)  
+
+
+let's create last query to get administrator password.
+
+
+query as following. 
+
+
+'UNION+SELECT+USERNAME_ABETVA,PASSWORD_HPWZVP+FROM+USERS_VLUVKU--
+
+
+
+
+
+
+![14](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/153e20ec-764d-4faa-bd12-04927c905d8c)
+
+
+- Explain: UNION: The UNION keyword combines the results of two SELECT statements into a single result set.
+SELECT USERNAME_ABETVA,PASSWORD_HPWZVP: This statement selects the values from two columns, USERNAME_ABETVA and PASSWORD_HPWZVP, in the first result set. These are likely the names of columns that store usernames and passwords for user accounts.
+FROM USERS_VLUVKU: This statement specifies the table from which the data in the first SELECT statement is being retrieved, in this case, USERS_VLUVKU.
+--: This is a comment in SQL syntax that terminates the query to prevent any additional data from executing. Anything that follows -- in the query is ignored.
+
+
+
+
+
+
+
+
+now copy link and brawse  you will see name of users columns and password 
+
+
+
+
+
+![13](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/4f489b1e-690b-4676-a62a-6ab2b1de6525)
+
+
+
+ 
+
+
+
+
+
+administrator | 7xslowm2238yot0mzq1t
+
+
+
+
+
+to solve the lab login as administrator 
+
+
+
+![15](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/daa0e123-eaa0-4eb6-815c-208cab1b4d61)
+
+
+
+
+
+
+
+
+
+
+
+
+solved lab thank you 🥇 
