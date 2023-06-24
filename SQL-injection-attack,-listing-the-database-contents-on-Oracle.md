@@ -110,6 +110,34 @@ query will be as follwing
 
 
 
+response ok. this mean datatype of two column is string and we can use two columns to extract usernames and password. 
+
+
+
+
+
+****
+
+
+
+
+
+
+
+now we need to know syntax of oracle database to extract table name then extract username and password columns name. 
+
+
+
+portswigger has cheat of syntax of databases. check this link https://portswigger.net/web-security/sql-injection/cheat-sheet
+
+another way. we can search on google to extract table names that exist information scheme. 
+
+every database while creating. it has static default tables, and every table has static default columns exist in database all of information exist in information scheme.
+
+
+
+
+
 
 
 
