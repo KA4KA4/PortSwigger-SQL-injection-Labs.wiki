@@ -22,7 +22,27 @@ now I sent single quote ' to see what happen.
 
 
 
+![1](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/8fff7884-4f59-40d7-bfba-29da5ee5d6cf)
 
 
 
 
+
+
+
+
+now we get error. note that maybe vulnerable to SQL injection
+
+
+
+
+
+
+
+****
+
+
+
+
+
+now 
