@@ -35,10 +35,55 @@ now let's prepare our lab for testing, access the lab and intercept the request 
 
 
 
-now we can control response for testing blind SQL Injection. meaning that  
+now we can control response for testing blind SQL Injection. meaning that check response when send regular request and when send break syntax to get error.
+
+
+
+send regular request:
+
+
+![3](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/6ac79669-f4e9-4d45-808e-c0f405eec9e0)
+
+
+note size of bytes send response to comparer.
+
+
+****
+
+
+then add single quote and send request 
 
 
 
 
+![4](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/8b5bd59e-e6b6-4128-a1c5-c32485bc447e)
+
+
+
+note size of bytes send response to comparer.
+
+
+
+
+
+
+
+****
+
+
+
+
+
+now we have two requests in comparer 
+
+
+
+
+![2](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/b7fd28d5-f5a4-4473-9263-f7cec0e72a11)
+
+
+
+
+note that two sizes of bytes in two responses it has been add some statement when send regular request and when send malicious request. this  is away of how we can get control of response 
 
 
