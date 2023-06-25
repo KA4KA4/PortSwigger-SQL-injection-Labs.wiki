@@ -84,6 +84,33 @@ now we have two requests in comparer
 
 
 
-note that two sizes of bytes in two responses it has been add some statement when send regular request and when send malicious request. this  is away of how we can get control of response 
+-note that two sizes of bytes in two responses it has been add some statement when send regular request and when send malicious request. this is a way of how we can get control of response.
+
+-we will send malicious request and check If our request is done in database. we will know that our request is done when database response included (Welcome back)
+
+
+-if response with no (Welcome back) this mean our request is invalid 
+
+
+
+
+****
+
+
+
+
+
+
+now we need to send condition requests and check if responded with (Welcome back). request will be as following 
+
+ TrackingId=A47stDPTvHMiDM8o' and '1'='1;
+
+
+
+- explain: 
+
+
+
+
 
 
