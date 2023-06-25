@@ -217,6 +217,76 @@ portswigger facilitate for us and give table name called users and columns calle
 
 
 
+now execute this command as following :
+
+
+' AND (SELECT 'a' FROM users WHERE username='administrator')='a
+
+
+
+
+
+![9](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/1b8df02d-5088-4e9a-b27a-7f7afefd883e)
+
+
+
+- Explain: The SELECT statement in the command is intended to retrieve the value a from the users table where the username column equals administrator. By surrounding this subquery with parentheses and comparing it to another literal a using the = operator, the expression will evaluate to TRUE if the subquery returned a result, and FALSE if it did not.
+
+
+
+we check our response is true because response is has (Welcome back!)
+
+
+
+
+note that if we change administrator user to anything we will get nothing  look at next photo:
+
+
+
+
+
+![10](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/2f6173e8-1482-46e7-ac81-9b7221ae293c)
+
+
+
+
+
+
+****
+
+
+
+
+
+
+
+
+
+
+
+after checked username is existing in database. The next step is to determine how many characters are in the password of the administrator user. To do this, change the value to: 
+
+
+
+
+' AND (SELECT 'a' FROM users WHERE username='administrator' AND LENGTH(password)>1)='a
+
+
+
+
+
+
+
+![11](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/46a84170-9f0a-4a6a-a23a-c18dc80f81b0)
+
+
+
+
+
+we have the same phrase (Welcome back!) in response this mean our request has been successfully processed.
+
+
+
 
 
 
