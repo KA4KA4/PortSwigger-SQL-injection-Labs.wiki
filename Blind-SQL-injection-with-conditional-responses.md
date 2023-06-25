@@ -150,7 +150,73 @@ now send request and check (Welcome back) in response :
 
 
 
- Verify that the "Welcome back" message does not appear in the response. This demonstrates how you can test a single boolean condition and infer the result. 
+ Verify that the "Welcome back" message does not appear in the response. This demonstrates how you can test a single Boolean condition and infer the result. 
+
+
+
+
+
+
+****
+
+
+
+
+now we can control in requests. we didn't see result but Boolean condition is effect in database because we checked response.
+
+
+
+next step is exfiltrate data from database, add query as fowling :
+
+
+' AND (SELECT 'a' FROM users LIMIT 1)='a
+
+
+start break query with ' and add and condition to check if a character is exist in users table, then limit is used in SQL if you want limit response to spesefic size and it can be used to determine the offset from the start of the result set, the last =a which checks if the string 'a' is equal to 'a'. Since the subquery is guaranteed to return the value 'a', the entire Boolean expression will always be true.
+
+
+
+
+
+![7](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/f62660e4-6f2a-42aa-96b6-4eea149a586e)
+
+
+
+
+
+
+
+
+
+
+now check response to see (WELCOME BACK)
+
+
+
+
+
+
+![8](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/61c15249-5c62-4be4-9dcf-c2c581da879d)
+
+
+
+
+
+this query approve that there is table called users in database. 
+
+
+
+****
+
+
+
+
+portswigger facilitate for us and give table name called users and columns called username and password.
+
+
+
+
+
 
 
 
