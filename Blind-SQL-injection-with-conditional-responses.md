@@ -283,10 +283,169 @@ after checked username is existing in database. The next step is to determine ho
 
 
 
-we have the same phrase (Welcome back!) in response this mean our request has been successfully processed.
+we have the same phrase (Welcome back!) in response this mean our request has been successfully processed. we will change number that after password until we don't get welcome back in response.  
+
+
+' AND (SELECT 'a' FROM users WHERE username='administrator' AND LENGTH(password)>2)='a
 
 
 
+
+
+
+![12](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/b307ec46-64d1-4419-806c-f49091fba34d)
+
+
+
+
+
+
+continue chanching number that after password word to 19 
+
+
+
+![13](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/d4d82c90-25b9-4475-8ac7-d09ed5e27f79)
+
+
+
+
+
+
+note that when change to 20 we will not get Welcome Back in response 
+
+
+
+
+![14](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/9957094b-cb66-4e23-9ebe-7ea14310b01f)
+
+
+
+
+
+
+this mean determined the length of the password, which is in fact 20 characters long. 
+
+
+
+****
+
+
+
+after detect length of the password. the next step is to test the character at each position to determine its value. we will use substr query and send request to intruder because This involves a much larger number of requests. the query will be as following:
+
+
+
+
+' AND (SELECT SUBSTRING(password,1,1) FROM users WHERE username='administrator')='a
+
+
+
+- explain: uses the SUBSTRING function to extract the first character of the password column in the users table where the username column is equal to administrator. The result is then checked if it is equal to the string "a".  
+
+
+
+
+
+
+
+now send to repeater and add on the last character.
+
+
+
+
+
+
+![15](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/f548c605-74cc-4a28-a60f-a91bdfe482a7)
+
+ 
+
+
+
+
+ To test the character at each position, you'll need to send suitable payloads in the payload position that you've defined. You can assume that the password contains only lowercase alphanumeric characters. Go to the Payloads tab, check that "Simple list" is selected, and under Payload settings add the payloads in the range a - z and 0 - 9. You can select these easily using the "Add from list" drop-down. 
+
+
+
+
+
+
+
+
+ Launch the attack by clicking the "Start attack" button or selecting "Start attack" from the Intruder menu. after intruder finish press on heist number of lengths you will see password. to check this is correct look at the response of Welcome back word. 
+
+
+
+
+
+![16](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/86704193-e6ba-4642-bef6-8a92c9c3784c)
+
+
+
+
+
+ Now, you simply need to re-run the attack for each of the other character positions in the password, to determine their value. To do this, go back to the main Burp window, and the Positions tab of Burp Intruder, and change the specified offset from 1 to 2. You should then see the following as the cookie value: 
+
+
+' AND (SELECT SUBSTRING(password,2,1) FROM users WHERE username='administrator')='a
+
+
+
+
+
+![17](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/55d5383e-e628-4f71-a585-a2c6a2c99231)
+
+
+
+
+
+start attack and look at the hiest number of length 
+
+
+
+
+
+
+![18](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/1f128e20-72e6-4fda-9881-88a61e4846ad)
+
+
+
+
+
+now we get the second character of password. 
+
+
+
+Continue this process testing offset 3, 4, and so on, until you have the whole password. note that password is changing 
+
+
+
+
+now password is 6yw30m21rn0ddpp861t2
+
+
+
+
+
+
+
+login as adinistrator and you will solve the lab 
+
+
+
+
+
+
+
+
+![19](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/85a727e9-051a-4f22-953d-059d3706f820)
+
+
+
+
+
+
+
+thank you 🥇 
 
 
 
