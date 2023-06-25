@@ -35,6 +35,7 @@ now let's prepare our lab for testing, access the lab and intercept the request 
 
 
 
+now we can control response for testing blind SQL Injection. meaning that  
 
 
 
