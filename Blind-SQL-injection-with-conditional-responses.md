@@ -107,7 +107,50 @@ now we need to send condition requests and check if responded with (Welcome back
 
 
 
-- explain: 
+- explain: we break syntax of query and make condition request where all conditions must be true for the combined condition to be true. (tracking id and 1=1) you can change and to or but query will execute one of two condition 
+
+
+
+
+
+
+
+****
+
+
+
+
+
+
+now send request and check (Welcome back) in response :
+
+
+
+
+![5](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/3c0c9329-a5f1-4410-a50e-859f638032c5)
+
+
+
+ Verify that the "Welcome back" message appears in the response. 
+
+
+
+
+****
+
+
+
+ Now change it to: ' AND '1'='2  
+
+
+
+
+![6](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/9324abb5-6ca5-410e-b766-1fc2a199c69f)
+
+
+
+
+ Verify that the "Welcome back" message does not appear in the response. This demonstrates how you can test a single boolean condition and infer the result. 
 
 
 
