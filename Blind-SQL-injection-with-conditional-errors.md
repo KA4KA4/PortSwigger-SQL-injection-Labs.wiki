@@ -47,7 +47,81 @@ As in the previous lab, we need to extract admin credentials from the lab’s SQ
 Let’s click on Gift button then send to repeater . check tracking id field, adding single quotation and see what happen:
 
 
+
+
+
 ![1](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/8f872030-15cc-4377-b956-8ea5db68ca7f)
+
+
+
+
+
+
+
+A syntax error [500 Internal Server Error] was received. error display in response request. now add two quotations:
+
+
+
+
+![2](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/59bb86e7-95fa-42bd-bab6-f27eb73718cf)
+
+
+
+
+Verify that the error disappears. this mean that we can control the syntax that has been sending to server.
+
+- for example can send condition and when the condition is successfully it appears error  
+
+- if the first character in password admin is a. divide 1/0 , this condition will be appending error with eternal server error in responding if 
+  character a in password administrator exists. if not exist responding will be ok. 
+
+
+
+
+
+
+****
+
+
+
+
+
+
+my control in database is based on errors that coming from database 
+
+
+
+now try adding other queries after first query and this queries maybe make error. 
+
+
+
+
+
+open cheat cheat from this link https://portswigger.net/web-security/sql-injection/cheat-sheet to get query quickly and editing based on scenario. 
+
+we will try the quiries in Conditional errors field 
+
+
+
+
+
+
+
+
+![3](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/21a46fc3-908d-4502-aba8-084922d664fe)
+
+
+Query:  SELECT CASE WHEN (YOUR-CONDITION-HERE) THEN TO_CHAR(1/0) ELSE NULL END FROM dual 
+
+- Explain: in this query execute first condition (for example first charcutier of admin password) and if this exist the second condition will execute (1/0) and result is[enternal server error] 
+
+if the first condition does not exist it will execute the last of the queries (ELSE NULL END FROM dual)
+
+
+
+
+
+
 
 
 
