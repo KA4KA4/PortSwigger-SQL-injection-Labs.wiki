@@ -44,7 +44,13 @@ As in the previous lab, we need to extract admin credentials from the lab’s SQ
 
 
 
-Let’s click on Gift button and then use it’s request within Burp Repeater to inject a bad character into category parameter.
+Let’s click on Gift button then send to repeater . check tracking id field, adding single quotation and see what happen:
+
+
+![1](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/8f872030-15cc-4377-b956-8ea5db68ca7f)
+
+
+
 
 
 
