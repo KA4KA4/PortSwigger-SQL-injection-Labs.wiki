@@ -44,4 +44,10 @@ As in the previous lab, we need to extract admin credentials from the lab’s SQ
 
 
 
-Let’s click on Accessories button and then use it’s request within Burp Repeater to inject a bad character into category parameter.
+Let’s click on Gift button and then use it’s request within Burp Repeater to inject a bad character into category parameter.
+
+
+
+
+
+
