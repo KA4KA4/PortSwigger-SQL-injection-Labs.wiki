@@ -36,10 +36,11 @@ As in the previous lab, we need to extract admin credentials from the lab’s SQ
 
 
    1) Find SQLi entry point
-   2) Identify amount of active columns
-   3) Determine the type of Data Base in use
-   4) Identify table and column names
-   5) Extract credentials
+   2) Determine database type (oracle-MySQL-Microsoft--...)
+   3) Identify amount of active columns
+   4) Determine the type of Data Base in use
+   5) Identify table and column names
+   6) Extract credentials
 
 
 
@@ -114,7 +115,6 @@ we will try the quiries in Conditional errors field
 Query:  SELECT CASE WHEN (YOUR-CONDITION-HERE) THEN TO_CHAR(1/0) ELSE NULL END FROM dual 
 
 - Explain: in this query execute first condition (for example first charcutier of admin password) and if this exist the second condition will execute (1/0) and result is[enternal server error].
-
 if the first condition does not exist it will ignore second condition (TO_CHAR(1/0)) and will execute the last of the queries (ELSE NULL END FROM dual)
 
 
@@ -123,10 +123,33 @@ if the first condition does not exist it will ignore second condition (TO_CHAR(1
 
 
 
+****
 
 
 
 
+
+
+now we need determine type of database.  add our query this will as following:
+
+
+'||(SELECT '')||' 
+
+
+
+![4](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/93925637-aeaf-4546-8e21-03812a61055e)
+
+
+
+
+
+[500 Internal Server Error] In this case, notice that the query still appears to be invalid. This may be due to the database type - try specifying a predictable table name in the query: 
+
+
+
+
+
+![5](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/fe9d4425-3faf-4493-b59d-57f318a771be)
 
 
 
