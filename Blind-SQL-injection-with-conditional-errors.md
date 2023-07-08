@@ -386,7 +386,21 @@ as we did in previous query, we will change the first condition as following:
 
 
  
-- Explain:  '||(SELECT CASE WHEN SUBSTR(password,1,1)='a' THEN TO_CHAR(1/0) ELSE '' END FROM users WHERE username='administrator')||'
+- Query   :  '||(SELECT CASE WHEN SUBSTR(password,1,1)='a' THEN TO_CHAR(1/0) ELSE '' END FROM users WHERE username='administrator')||'
+
+- explain :  first we beak query with single quote (') then use substr to determine extract every single character in password. inside bracket has password this is column that has character password then has two numbers for detecting from 1 to anything but in this situation we will use first number that comes after password for changing this number in burp intruder then comparing charachter password with a that come after (=) . if this true will be get error if not result will be 200 OK
+
+
+
+
+- now send request to intruder,  press on add butom a  
+
+
+
+
+
+
+![16](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/4043cbdc-4926-47d1-b044-994e64fb8f8b)
 
 
 
@@ -395,7 +409,83 @@ as we did in previous query, we will change the first condition as following:
 
 
 
+- go to payloads > payload settings  and choose from 0-9 and a-z 
 
+
+
+
+
+![17](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/dde851be-3704-4f3c-beba-627509129d40)
+ 
+
+
+
+
+
+
+
+start attack 
+
+
+
+
+
+
+![18](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/8ee23dae-4e30-42b7-a203-5faced5210b2)
+
+
+
+
+
+
+
+ntice that all of requests are 200 OK but there is one request hass 500internal server error this mean thia password and our query has successfully. 
+
+
+
+
+
+
+change number in function query to number 2 
+
+
+
+
+
+
+
+![19](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/3bf9d940-72c9-44dc-91c7-e52f032a492a)
+
+
+
+
+
+
+
+
+start attack. we will see the same in previous attack we get second character of administrator password. keep going changing number in query function until just get 200 OK in all of request. this will be 19 character length.  
+
+
+
+
+
+![20](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/704c78a4-1de0-41a8-bd29-ac81ec91ab54)
+
+
+keep going and changing 
+
+
+
+
+save password in note.
+
+
+
+****
+
+
+
+after getting password go to login page 
 
 
 
