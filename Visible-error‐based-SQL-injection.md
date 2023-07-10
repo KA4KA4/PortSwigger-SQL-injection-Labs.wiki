@@ -108,7 +108,37 @@ after testing and release the query start with ' and end with -- we can crate ou
 
 
 
-o start query 
+we can Extracting data via visible error messages meaning that we can potentially elicit error messages that leak sensitive data returned by your malicious query. 
+
+
+
+
+
+
+
+now use this query:
+
+
+' AND CAST((SELECT password from users limit 1) AS int)--
+
+
+
+
+- explain: first break the query with single quote then used cast to select a password from table users and use a limit 1 option cause I want display one number of rows that are returned by a query. This is useful for situations where a large number of rows are returned. then use AS int because the CAST function which is converting the password value retrieved from the users table to an integer data type. finish the query by add -- to tell database ending of query .
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
 
 
 
