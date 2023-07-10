@@ -102,8 +102,13 @@ there is no longer receive an error. This suggests that the query is now handlin
 
 
 
+
 after testing and release the query start with ' and end with -- we can crate our query inside these (' --)
 
+
+
+
+o start query 
 
 
 
