@@ -1,4 +1,6 @@
-hello today we are going to talk about other type of SQL Injection Vulnerability 
+hello
+
+today we are going to talk about other type of SQL Injection Vulnerability 
 
 The application uses a tracking cookie for analytics and performs a SQL query containing the value of the submitted cookie. The results of the SQL query are not returned. 
 
@@ -13,8 +15,8 @@ access the lab and intercept request and send request to repeater.
 
 
 
+![1](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/f5e91aeb-a58d-4453-9456-2e979b072b10)
 
-![1](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/d9a9c788-0b15-4c6e-8110-7526e8c9aef9)
 
 
 
@@ -59,6 +61,33 @@ it's regular response. now we need to break syntax to check error because error 
 
 
 
+now we get error. this error indicates that this application maybe vulnerable to SQL Injection.
+
+
+
+
+- note: two statement error disappear when try close query with double quote '' 
+
+
+
+![2](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/670d7927-74de-430c-be89-d31e307c2a0d)
+
+
+
+
+and when delete one quote and add comment as following? 
+
+
+
+
+
+![3](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/aa4a6dc4-e596-4f3c-b1de-85774f831b6f)
+
+
+
+
+
+there is no longer receive an error. This suggests that the query is now handling and valid. 
 
 
 
@@ -66,6 +95,14 @@ it's regular response. now we need to break syntax to check error because error 
 
 
 
+
+****
+
+
+
+
+
+after testing and release the query start with ' and end with -- we can crate our query inside these (' --)
 
 
 
