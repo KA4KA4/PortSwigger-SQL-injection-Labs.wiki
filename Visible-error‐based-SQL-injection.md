@@ -216,9 +216,17 @@ after detect valid query the next step is extracting username column FROM users 
 
 
 
+
+
+
 - we get another error
 
  
+
+
+
+
+
 ![10](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/6766baf0-5cd5-48db-aba3-592db8deabd8)
 
 
@@ -227,6 +235,20 @@ after detect valid query the next step is extracting username column FROM users 
 
 
 
+this error because we didn't detect how many Raws returned. we will use LIMIT 1 to return the first Raws.   the query will be as following :
+
+
+
+' AND 1=CAST((SELECT username FROM users LIMIT 1) AS int)--
+
+
+
+![13](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/f8407834-1122-4cf6-93c5-d0613bb4c4ef)
+
+
+
+
+this error indicate the length of character that enters the database is too long. we will try remove token cookie maybe backend not valid if the cookie existing in request or not. send  request as following :
 
 
 
@@ -234,8 +256,46 @@ after detect valid query the next step is extracting username column FROM users 
 
 
 
+![14](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/cd93b740-69ea-4cc1-bd93-f6f690823041)
 
 
+
+
+as we expected . backend send request to database without check cookie token. username is administrator
+
+
+
+****
+
+
+
+now change the between brackets replace with username with password to get passord of administrator user . the query will be as following :
+
+
+![15](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/42a1f9b2-0e88-4729-aa85-255f30ffd224)
+
+
+
+
+
+
+
+now we have password of user administrator.  login to solve the lab :
+
+
+
+
+
+
+![16](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/537ea289-313a-45f1-ae62-5dcd63dc4fbe)
+
+
+
+
+
+
+
+thank you 🥇 
 
 
 
