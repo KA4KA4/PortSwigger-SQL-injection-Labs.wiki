@@ -134,7 +134,7 @@ delay has been happening in response and response returned after 10seconds.
 
 
 
-but if we add false condition response will return directly as following :
+but if we add false condition response will return directly as following:
 
 
 
@@ -144,10 +144,43 @@ but if we add false condition response will return directly as following :
 
 
 
+note that response didn't take long time to return
 
 
 
 
+
+****
+
+
+
+
+
+
+
+
+
+now we will use condition request to check if username is existing into database or not. as we knew in previous steps if user is already exist delay will happen f not response will not take long time to back 
+
+
+
+
+
+
+we will use previous request but with change the condition that into between brackets. 
+
+
+
+
+ ' || (SELECT CASE WHEN (username='administrator') THEN pg_sleep(10) ELSE pg_sleep(0) END) from users--
+
+
+- Explain: 
+
+
+
+
+![8](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/700bf396-f3f3-4965-85b4-cf592dee5b0f)
 
 
 
