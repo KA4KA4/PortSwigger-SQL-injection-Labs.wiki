@@ -93,7 +93,59 @@ response has been delaying for 10 seconds. this indicate that the query is valid
 
 
 
-the next step is confirmed that the users table exists in database. every relational database management has information scheme, and this is built-in databases. 
+
+the next step is use conditional true query to confirm that true or false condition execute in database, it will delay 10 seconds if not response will return directly. 
+
+
+
+this query that we will use in request but with editing. the query will be as following:
+
+
+
+ ' || (SELECT CASE WHEN (1=1) THEN pg_sleep(10) ELSE pg_sleep(0) END)--
+
+
+- Explain: first break the query with single quote ' then use || this is concatenation operator that concatenates two strings, then use conditional query to check if 1 is equal 1 function pg_sleep  will execute and delay will happen for 10 seconds. if conditional query is not equal database will ignore function pg_sleep and will execute the last of query that what after ELSE and response will return directly. ending our query with -- to ignore what comes after.
+
+
+
+
+now send request with the query as following:
+
+
+
+![6](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/713cdaad-28e1-426a-be54-6ac8eff61613)
+
+
+
+
+delay has been happening in response and response returned after 10seconds.
+
+
+
+
+
+
+
+
+****
+
+
+
+
+
+but if we add false condition response will return directly as following :
+
+
+
+![7](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/3f458165-ae41-4806-bd7e-f6d3810972a4)
+
+
+
+
+
+
+
 
 
 
