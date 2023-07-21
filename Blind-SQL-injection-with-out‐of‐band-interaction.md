@@ -17,5 +17,14 @@ Blind SQL injection with out-of-band interaction can be useful in scenarios wher
 
 
 
-Access the lab and send request to repeater.  
+Access the lab and send request to repeater. Port swiggers facilitate testing and detect vulnerable parameter it in (TrackingId)  but in real scenario we should test all of parameters that we encounter during testing.
+
+
+
+
+![1](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/822a6623-899b-4a22-b40e-b07fafc67246)
+
+
+
+
 
