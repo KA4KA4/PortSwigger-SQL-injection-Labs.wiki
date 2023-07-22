@@ -4,7 +4,7 @@ Hello
 
 today we are going to talking about new technique of blind SQL injection. 
 
-Blind SQL injection with out-of-band interaction is a technique used when the application is not returning the results of the injected SQL query in the application's response . It involves triggering an out-of-band interaction, such as a DNS or HTTP request, to exfiltrate data from the database.
+Blind SQL injection with out-of-band interaction is a technique used when the application is not returning the results of the injected SQL query in the application's response. It involves triggering an out-of-band interaction, such as a DNS or HTTP request, to exfiltrate data from the database.
 
 This technique can be used when the application is blind to the injected SQL. In this scenario, the application may not return any errors or data in response to a SQL injection attempt.
 
@@ -14,6 +14,55 @@ Blind SQL injection with out-of-band interaction can be useful in scenarios wher
 
 
 ****
+
+
+
+in the same type of out of band SQL injection attack. it happens when application use XML to transmit data between application and browser.
+
+
+
+
+
+- what is XML? 
+
+
+stands for Extensible Markup language. this is programming language such as html but the core difference between them is XML using for store data and transmit data between application and browser. but html using to display data on browser.
+
+
+
+The XML is like the JSON, and with the advent of the JSON, the XML began to disappear.
+
+
+
+The HTML consists of predefined tags, which means predefined or reserved tags, and you use them like (dev, strong, head), but the XML you name the tag at your convenience, and it is preferable that its name describes the data inside the tag.
+
+
+there's something called (entity) Inside it stores a value and you can call it in many different places inside the XML Document, and the Entity is defined in a specific place, which is the DTD.
+
+
+
+DTD = Document Type Definition
+
+
+We said that the Entity is like the variable, but it differs in that it not only stores a value that you just put in, but you can store a value from the Local file, or from an external site, and this is called External Entity, and this causes many attacks.
+
+
+The problem is with the Entity, and the one that causes the XXE vulnerability is the Attribute called SYSTEM, which in turn tells the Entity that its data will be obtained from a local file or remote source in general, and this is an example of the weak code that you can exploit.
+
+
+
+
+- Definition of XXE vulnerability?
+
+
+
+It is a vulnerability that occurs when Entity takes its value or data from a file on the server or from an external site. Therefore, here I can change the file name and display the content of another file or display an external site other than the one in the original code. This will make the server with the XML file on it send a request to an external server, and thus an SSRF attack will occur.
+
+
+
+****
+
+
 
 
 
@@ -36,9 +85,60 @@ now let's start.
 
 
 
+open cheat-cheat in portswigger this has the most of queries in SQL Injection attack https://portswigger.net/web-security/sql-injection/cheat-sheet
 
 
+
+then go to DNS Lookup because response of database will send to third party server, and it will not respond in application response 
+
+
+
+![3](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/2f7ca3e9-299d-4ac7-bfed-b349f2ecdeec)
+
+
+
+****
+
+
+now open collaborator this is as external server, and we can control it. 
+
+
+
+
+![4](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/19388d1f-2bdb-4ca3-93ae-851141e112fe)
+
+
+
+
+
+then press copy to get the link.
+
+
+![4](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/d3a09f21-95aa-43f2-a9ca-08e776be7436)
  
+
+
+
+save the link in note .
+
+
+
+
+****
+
+
+
+
+
+
+now we need to create the query to sending to database and response will return to burp collaborator .
+
+
+
+
+
+
+
 
 
 
