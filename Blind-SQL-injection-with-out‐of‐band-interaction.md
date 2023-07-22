@@ -162,17 +162,25 @@ now send the request
 
 
 
+response will send to collaborator as following:
+
+
+
+![7](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/b8235016-e12d-4b84-8f1e-dc1e093239e6)
+
+
+
+
+
+this mean content of database will display in collaborator. in a real-world situation, you would use Burp Collaborator to verify that your payload had indeed triggered a DNS lookup and potentially exploit this behavior to exfiltrate sensitive data from the application. 
+
+
 
 
 
 
 
 ![5](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/4df54d5e-13da-4f1d-838a-098c9c03a7f1)
-
-
-
-
-
 
 
 
