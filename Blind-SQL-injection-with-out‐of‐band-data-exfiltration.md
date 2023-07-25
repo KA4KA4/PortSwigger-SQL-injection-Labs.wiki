@@ -66,7 +66,22 @@ Blind Out-of-band SQL Injection vulnerabilities are used when the vulnerable web
 
 
 
-the first this we will do is detect vulnerable parameter is in tracking id 
+open cheat-cheat and go to DNS lookup with data exfiltration then choose oracle. 
 
 
+![2](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/6bb85ef3-9208-4d3a-af4b-de0cf58d27f6)
+
+
+we will edit on this query. move it to notepad
+
+
+
+
+
+****
+
+
+
+
+the next this of editing is burp collaborator this act as external server and attacker can control it 
 
