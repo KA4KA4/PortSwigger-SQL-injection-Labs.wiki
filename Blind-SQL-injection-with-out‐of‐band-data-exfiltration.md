@@ -142,10 +142,10 @@ now it's time for editing the query to get the password of administrator user. q
 
 
 - Explain: 
-1)start break syntax of query by add single quote (').
+1) start break syntax of query by add single quote (').
  
-2)UNION to combines the results of two or more SELECT statements into a single table of all the rows from each SELECT statement.SELECT to retrieve data from one or more tables within an SQL database. It allows you to specify which columns to retrieve, which table or tables to retrieve from, and optional WHERE conditions to filter the results.
+2) UNION to combines the results of two or more SELECT statements into a single table of all the rows from each SELECT statement.SELECT to retrieve data from one or more tables within an SQL database. It allows you to specify which columns to retrieve, which table or tables to retrieve from, and optional WHERE conditions to filter the results.
 
-3)EXTRACTVALUE
+3) EXTRACTVALUE
   
 
