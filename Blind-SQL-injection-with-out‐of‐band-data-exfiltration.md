@@ -158,4 +158,36 @@ now it's time for editing the query to get the password of administrator user. q
 
 ****
 
-now send the request and see what happend :
+
+
+
+now send the request and see what happened :
+
+
+
+
+![4](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/4db64074-a5f1-47b3-9697-ccfee2833bc9)
+
+
+
+
+look it the log it contains password of administrator user. 
+
+
+**** 
+
+
+
+
+now login with administrator user with password 
+
+
+
+
+![5](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/352577d0-8b82-4c4b-b283-8a584af6964c)
+
+
+
+
+
+we solved the lab . thank you 🥇 
