@@ -83,5 +83,19 @@ we will edit on this query. move it to notepad
 
 
 
-the next this of editing is burp collaborator this act as external server and attacker can control it 
+the next this of editing is burp collaborator this act as external server and attacker can control it. it happen by add query and inside query add collaborator link and response of server will send to collaborator log. it has sensitive information such as password of username. 
+
+
+now go to burp collaborator :
+
+
+![3](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/653ed7d0-9d25-4be6-8061-9aff0ea2f0c6)
+
+
+
+
+and press on copy to clipboard. you will get the link collaborator link. add that link to notepad beside the query of sql.
+
+
+
 
