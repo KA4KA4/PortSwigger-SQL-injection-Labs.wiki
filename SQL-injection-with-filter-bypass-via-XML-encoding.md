@@ -89,6 +89,16 @@ Observe that your request has been blocked due to being flagged as a potential a
 - what is WAF?
 stands for Web Application Firewall, is a security solution that protects web applications from various types of attacks. It is specifically designed to defend against threats targeting the application layer of the web stack. The primary goal of a WAF is to identify and block malicious traffic before it reaches the web application.
 
+WAFs can provide protection against a wide range of attacks, including but not limited to:
+
+1)SQL Injection: An attack where malicious SQL queries are injected into a web application's database.
+2)Cross-Site Scripting (XSS): A type of attack where malicious scripts are injected into web pages viewed by other users.
+3)Cross-Site Request Forgery (CSRF): An attack that tricks authenticated users into performing unwanted actions without their knowledge.
+4)Remote File Inclusion (RFI): An attack where an attacker includes remote files on a web server to execute arbitrary code.
+
+
+****
+
 
 
 
