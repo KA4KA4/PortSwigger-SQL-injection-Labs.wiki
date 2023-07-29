@@ -101,4 +101,28 @@ WAFs can provide protection against a wide range of attacks, including but not l
 
 
 
-next step is Bypass the WAF 
+next step is Bypass the WAF becouse Looks like there are some filtering that blocks our SQL injection payload!
+
+To bypass XML-based SQL injection, we can use an XML escape sequence!!
+
+For example, we can use an [online tool](https://coderstoolbox.net/string/#!encoding=xml&action=encode&charset=us_ascii) to encode XML strings:
+
+
+![Pasted image 20221211025807](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/5fd0f2a8-46dd-4a72-b7e4-31d3f2a51d44)
+
+
+
+
+step way to bypass WAF is use tool in burp suite called Hackvertor. try obfuscating our payload with this tool. we can found it in extensions :
+
+
+![6](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/5b076064-c013-44c8-b3bc-d2a6177d3ea6)
+
+
+
+
+
+
+
+
+
