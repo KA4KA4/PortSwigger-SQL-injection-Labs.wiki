@@ -101,4 +101,4 @@ WAFs can provide protection against a wide range of attacks, including but not l
 
 
 
-
+next step is Bypass the WAF 
