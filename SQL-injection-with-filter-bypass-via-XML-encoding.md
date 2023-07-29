@@ -38,4 +38,34 @@ check stock then send request to repeater
 As you can see, this form is sending a POST request to /product/stock, and it requires a parameter called productId and storeId.
 
 
+no we need to detect vulnerability. probe the storeId to see whether your input is evaluated. For example, try replacing the ID with mathematical expressions that evaluate to other potential ID.
+
+
+
+![3](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/5690f186-21d1-4e22-b575-c622f1f97a96)
+
+
+
+
+
+
+
+Observe that your input appears to be evaluated by the application, returning the stock for different stores.
+
+
+
+****
+
+now we need to determine the number of columns returned by the original query by appending a UNION SELECT statement to the original store ID. will use query as following: 
+
+<storeId>1 UNION SELECT NULL</storeId>
+
+-Explain: 
+
+
+
+
+
+
+
 
