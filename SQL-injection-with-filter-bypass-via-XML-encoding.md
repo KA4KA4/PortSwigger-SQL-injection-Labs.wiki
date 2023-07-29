@@ -170,4 +170,15 @@ send the rquest :
 
 
 
-we get usernames and passwords.  
+we get usernames and passwords.  administrator~ylgsuolrqxkfhwfjtkhh
+
+
+
+go to login page and login wth administrator user 
+
+![10](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/538b08fd-9314-4f6c-a4da-2d636e5b7edd)
+
+
+
+
+and lab has been solved 🥇 
