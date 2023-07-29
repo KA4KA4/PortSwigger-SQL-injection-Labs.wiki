@@ -135,3 +135,39 @@ heilight my exploit > right click > extintions > hackvertor > encode > hex_entit
 
 
 after send the request our query bypassed 
+
+
+****
+
+
+
+now let's add another NULL 
+
+
+![8](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/b82dfab4-d646-4841-afb8-10b1cdefab4c)
+
+
+
+
+and we get 0 units so there's definitely only one column in the application, so we are only able to output the content in one column which means if we're trying to output the content of two columns which is usernames and passwords columns, we need to concatenate them in one column.
+
+
+
+
+query will be as following:
+
+<storeId><@hex_entities>1 UNION SELECT username || '~' || password FROM users<@/hex_entities></storeId>
+
+
+
+
+send the rquest :
+
+
+
+![9](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/8ef364e4-3baa-4d6d-89e0-245e9ab8db80)
+
+
+
+
+we get usernames and passwords.  
