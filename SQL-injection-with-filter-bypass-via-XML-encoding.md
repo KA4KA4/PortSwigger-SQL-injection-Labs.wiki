@@ -111,15 +111,26 @@ For example, we can use an [online tool](https://coderstoolbox.net/string/#!enco
 ![Pasted image 20221211025807](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/5fd0f2a8-46dd-4a72-b7e4-31d3f2a51d44)
 
 
+****
 
 
-step way to bypass WAF is use tool in burp suite called Hackvertor. try obfuscating our payload with this tool. we can found it in extensions :
+
+step way to bypass WAF is use tool in burp suite called Hackvertor. try obfuscating our payload with this tool. we can find it in extensions then search on word and install:
+
 
 
 ![6](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/5b076064-c013-44c8-b3bc-d2a6177d3ea6)
 
 
 
+
+now we need to change format to bypass WAF. steps to use hackvertor :
+
+heilight my exploit > right click > extintions > hackvertor > encode > hex_entities . query will be as following. 
+
+
+
+![7](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/9f26a673-b8b3-4081-8444-104863477059)
 
 
 
