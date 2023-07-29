@@ -67,12 +67,27 @@ now we need to determine the number of columns returned by the original query by
 
 
 
-now send request 
+
+
+
+****
 
 
 
 
+now send request and see what happen :
 
+
+
+![4](https://github.com/KA4KA4/PortSwigger-SQL-injection-Labs/assets/101402676/2bd73600-ac36-4e9d-9517-785ad5f46d36)
+
+
+
+Observe that your request has been blocked due to being flagged as a potential attack. WAF is Detect our request .
+
+
+- what is WAF?
+stands for Web Application Firewall, is a security solution that protects web applications from various types of attacks. It is specifically designed to defend against threats targeting the application layer of the web stack. The primary goal of a WAF is to identify and block malicious traffic before it reaches the web application.
 
 
 
