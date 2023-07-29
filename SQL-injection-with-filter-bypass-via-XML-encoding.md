@@ -134,6 +134,4 @@ heilight my exploit > right click > extintions > hackvertor > encode > hex_entit
 
 
 
-
-
-
+after send the request our query bypassed 
