@@ -60,7 +60,20 @@ now we need to determine the number of columns returned by the original query by
 
 <storeId>1 UNION SELECT NULL</storeId>
 
+
 -Explain: 
+
+
+
+start with storeid this store in application and number of stores is 1. then use our query and starting with union select.  In SQL, the UNION operator is used to combine the results of two or more SELECT statements into a single result set. 
+
+
+
+
+
+
+
+
 
 
 
